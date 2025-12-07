@@ -1,0 +1,1089 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Gibbi Real Estate - Your Trusted Partner in Gambian Property</title>
+    <meta name="description" content="Gibbi Real Estate offers premium residential homes for sale and rent, plus fully demarcated land plots in Serekunda, Gambia. Find your dream property today.">
+    <meta name="keywords" content="real estate Gambia, properties Serekunda, houses for sale Gambia, land plots Gambia, property rental Gambia">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://gibbirealestate.com/">
+    <meta property="og:title" content="Gibbi Real Estate - Your Trusted Partner in Gambian Property">
+    <meta property="og:description" content="Premium residential homes and land plots in Serekunda, Gambia. Trusted real estate services with 15+ years of experience.">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://gibbirealestate.com/">
+    <meta property="twitter:title" content="Gibbi Real Estate - Your Trusted Partner in Gambian Property">
+    <meta property="twitter:description" content="Premium residential homes and land plots in Serekunda, Gambia. Trusted real estate services with 15+ years of experience.">
+    
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <div class="flag-logo">
+                    <div class="flag-red"></div>
+                    <div class="flag-white-top"></div>
+                    <div class="flag-blue"></div>
+                    <div class="flag-white-bottom"></div>
+                    <div class="flag-green"></div>
+                </div>
+                <h1>Gibbi Real Estate</h1>
+            </div>
+            <nav class="nav">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="properties.html" class="nav-link">Properties</a>
+                <a href="land.html" class="nav-link">Land</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-wrapper">
+                <div class="hero-content">
+                    <h2 class="hero-title">Your Trusted Partner in Gambian Property: Houses, Rentals, and Demarcated Land.</h2>
+                    <p class="hero-subtitle">Based in Serekunda, Gibbi Real Estate offers a premium selection of residential homes for sale and rent, alongside fully demarcated land plots in key growth areas. Secure your dream property with cash or flexible mortgage options.</p>
+                    <div class="hero-cta">
+                        <a href="#properties" class="btn btn-primary">View Houses for Sale</a>
+                        <a href="#land" class="btn btn-secondary">View Lands</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="images/hero-neighborhood.jpg" alt="Modern Residential Neighborhood - Premium Properties in Serekunda" class="house-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Properties Section -->
+    <section id="properties" class="properties-section">
+        <div class="container">
+            <h2 class="section-title">Featured Properties</h2>
+            <p style="text-align: center; margin-bottom: var(--spacing-md); color: var(--color-gray);">Discover our premium selection of residential homes for sale in Serekunda and surrounding areas.</p>
+            
+            <!-- Search and Filter Bar -->
+            <div class="search-filter-bar">
+                <div class="search-box">
+                    <input type="text" id="property-search" placeholder="Search properties by name or location..." class="search-input">
+                    <button type="button" class="search-btn" aria-label="Search">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <path d="m21 21-4.35-4.35"></path>
+                        </svg>
+                    </button>
+                </div>
+                <div class="filter-controls">
+                    <select id="filter-price" class="filter-select">
+                        <option value="">All Prices</option>
+                        <option value="0-4000000">Under GMD 4M</option>
+                        <option value="4000000-5000000">GMD 4M - 5M</option>
+                        <option value="5000000-6000000">GMD 5M - 6M</option>
+                        <option value="6000000+">Above GMD 6M</option>
+                    </select>
+                    <select id="filter-bedrooms" class="filter-select">
+                        <option value="">All Bedrooms</option>
+                        <option value="3">3 Bedrooms</option>
+                        <option value="4">4 Bedrooms</option>
+                        <option value="5">5+ Bedrooms</option>
+                    </select>
+                    <select id="filter-location" class="filter-select">
+                        <option value="">All Locations</option>
+                        <option value="Fajikunda">Fajikunda</option>
+                        <option value="Serekunda">Serekunda</option>
+                        <option value="Bakau">Bakau</option>
+                        <option value="Kololi">Kololi</option>
+                        <option value="Manjai">Manjai</option>
+                        <option value="Latrikunda">Latrikunda</option>
+                        <option value="Brusubi">Brusubi</option>
+                        <option value="Kotu">Kotu</option>
+                        <option value="Senegambia">Senegambia</option>
+                        <option value="Kanifing">Kanifing</option>
+                        <option value="Abuko">Abuko</option>
+                        <option value="Tallinding">Tallinding</option>
+                    </select>
+                    <button type="button" id="clear-filters" class="btn btn-secondary">Clear Filters</button>
+                </div>
+            </div>
+            
+            <div class="properties-grid" id="properties-grid">
+                <!-- Property 1 -->
+                <div class="property-card" data-price="4500000" data-bedrooms="3" data-location="Fajikunda" data-name="The Coastal Bungalow">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600&q=80" alt="Classic Gambian Bungalow" class="property-img" loading="lazy">
+                    </div>
+                    <div class="property-info">
+                        <h3 class="property-name">The Coastal Bungalow</h3>
+                        <p class="property-price">GMD 4,500,000</p>
+                        <p class="property-location">📍 Fajikunda, Serekunda Area</p>
+                        <p class="property-type">Classic Gambian Standard Bungalow</p>
+                        <ul class="property-details">
+                            <li>🛏️ 3 Bedrooms (1 Ensuite Master)</li>
+                            <li>🚿 2 Full Bathrooms</li>
+                            <li>🍳 Spacious, Fitted Kitchen with Granite Countertops</li>
+                            <li>🛋️ Large Open-Plan Living & Dining Area</li>
+                            <li>📐 20 × 20 Meters (400 sqm)</li>
+                            <li>✅ Perimeter wall, tiled floors, reliable water/electricity connection</li>
+                        </ul>
+                        <a href="#" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Property 2 -->
+                <div class="property-card" data-price="5200000" data-bedrooms="4" data-location="Serekunda" data-name="The Serekunda Villa">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600&q=80" alt="Classic Gambian Villa" class="property-img" loading="lazy">
+                    </div>
+                    <div class="property-info">
+                        <h3 class="property-name">The Serekunda Villa</h3>
+                        <p class="property-price">GMD 5,200,000</p>
+                        <p class="property-location">📍 Serekunda Central</p>
+                        <p class="property-type">Classic Gambian Standard Bungalow</p>
+                        <ul class="property-details">
+                            <li>🛏️ 4 Bedrooms (2 Ensuite)</li>
+                            <li>🚿 3 Full Bathrooms</li>
+                            <li>🍳 Modern Fitted Kitchen</li>
+                            <li>🛋️ Spacious Living & Dining Area</li>
+                            <li>📐 25 × 20 Meters (500 sqm)</li>
+                            <li>✅ Fully fenced, tiled throughout, water/electricity</li>
+                        </ul>
+                        <a href="#" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Property 3 -->
+                <div class="property-card" data-price="3800000" data-bedrooms="3" data-location="Bakau" data-name="The Garden Estate">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600&q=80" alt="Classic Gambian Estate" class="property-img" loading="lazy">
+                    </div>
+                    <div class="property-info">
+                        <h3 class="property-name">The Garden Estate</h3>
+                        <p class="property-price">GMD 3,800,000</p>
+                        <p class="property-location">📍 Bakau, Serekunda Area</p>
+                        <p class="property-type">Classic Gambian Standard Bungalow</p>
+                        <ul class="property-details">
+                            <li>🛏️ 3 Bedrooms (1 Ensuite Master)</li>
+                            <li>🚿 2 Full Bathrooms</li>
+                            <li>🍳 Fitted Kitchen with Modern Appliances</li>
+                            <li>🛋️ Open-Plan Living & Dining</li>
+                            <li>📐 18 × 20 Meters (360 sqm)</li>
+                            <li>✅ Beautiful garden, perimeter wall, all utilities</li>
+                        </ul>
+                        <a href="#" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Property 4 -->
+                <div class="property-card" data-price="6500000" data-bedrooms="4" data-location="Kololi" data-name="The Ocean View Home">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600&q=80" alt="Classic Gambian Home" class="property-img" loading="lazy">
+                    </div>
+                    <div class="property-info">
+                        <h3 class="property-name">The Ocean View Home</h3>
+                        <p class="property-price">GMD 6,500,000</p>
+                        <p class="property-location">📍 Kololi, Serekunda Area</p>
+                        <p class="property-type">Classic Gambian Standard Bungalow</p>
+                        <ul class="property-details">
+                            <li>🛏️ 4 Bedrooms (2 Ensuite)</li>
+                            <li>🚿 3 Full Bathrooms</li>
+                            <li>🍳 Luxury Kitchen with Granite</li>
+                            <li>🛋️ Large Living & Dining with Ocean View</li>
+                            <li>📐 30 × 25 Meters (750 sqm)</li>
+                            <li>✅ Prime location, fully secured, premium finishes</li>
+                        </ul>
+                        <a href="#" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Property 5 -->
+                <div class="property-card" data-price="4200000" data-bedrooms="3" data-location="Manjai" data-name="The Family Residence">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600&q=80" alt="Classic Gambian Residence" class="property-img" loading="lazy">
+                    </div>
+                    <div class="property-info">
+                        <h3 class="property-name">The Family Residence</h3>
+                        <p class="property-price">GMD 4,200,000</p>
+                        <p class="property-location">📍 Manjai, Serekunda Area</p>
+                        <p class="property-type">Classic Gambian Standard Bungalow</p>
+                        <ul class="property-details">
+                            <li>🛏️ 3 Bedrooms (1 Ensuite Master)</li>
+                            <li>🚿 2 Full Bathrooms</li>
+                            <li>🍳 Spacious Kitchen</li>
+                            <li>🛋️ Comfortable Living & Dining</li>
+                            <li>📐 20 × 20 Meters (400 sqm)</li>
+                            <li>✅ Family-friendly, secure, all amenities</li>
+                        </ul>
+                        <a href="#" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Property 6 -->
+                <div class="property-card" data-price="4800000" data-bedrooms="3" data-location="Latrikunda" data-name="The Modern Bungalow">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600&q=80" alt="Classic Gambian Bungalow" class="property-img" loading="lazy">
+                    </div>
+                    <div class="property-info">
+                        <h3 class="property-name">The Modern Bungalow</h3>
+                        <p class="property-price">GMD 4,800,000</p>
+                        <p class="property-location">📍 Latrikunda, Serekunda Area</p>
+                        <p class="property-type">Classic Gambian Standard Bungalow</p>
+                        <ul class="property-details">
+                            <li>🛏️ 3 Bedrooms (1 Ensuite Master)</li>
+                            <li>🚿 2 Full Bathrooms</li>
+                            <li>🍳 Modern Fitted Kitchen</li>
+                            <li>🛋️ Spacious Living & Dining</li>
+                            <li>📐 22 × 20 Meters (440 sqm)</li>
+                            <li>✅ Contemporary design, fully tiled, utilities connected</li>
+                        </ul>
+                        <a href="#" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Property 7 -->
+                <div class="property-card" data-price="5500000" data-bedrooms="4" data-location="Brusubi" data-name="The Serenity House">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600585152915-d208bec867a1?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600&q=80" alt="Classic Gambian House" class="property-img" loading="lazy">
+                    </div>
+                    <div class="property-info">
+                        <h3 class="property-name">The Serenity House</h3>
+                        <p class="property-price">GMD 5,500,000</p>
+                        <p class="property-location">📍 Brusubi, Serekunda Area</p>
+                        <p class="property-type">Classic Gambian Standard Bungalow</p>
+                        <ul class="property-details">
+                            <li>🛏️ 4 Bedrooms (2 Ensuite)</li>
+                            <li>🚿 3 Full Bathrooms</li>
+                            <li>🍳 Premium Kitchen</li>
+                            <li>🛋️ Elegant Living & Dining</li>
+                            <li>📐 25 × 25 Meters (625 sqm)</li>
+                            <li>✅ Peaceful location, premium finishes, fully secured</li>
+                        </ul>
+                        <a href="#" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Property 8 -->
+                <div class="property-card" data-price="3900000" data-bedrooms="3" data-location="Kotu" data-name="The Comfort Home">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600&q=80" alt="Classic Gambian Home" class="property-img" loading="lazy">
+                    </div>
+                    <div class="property-info">
+                        <h3 class="property-name">The Comfort Home</h3>
+                        <p class="property-price">GMD 3,900,000</p>
+                        <p class="property-location">📍 Kotu, Serekunda Area</p>
+                        <p class="property-type">Classic Gambian Standard Bungalow</p>
+                        <ul class="property-details">
+                            <li>🛏️ 3 Bedrooms (1 Ensuite Master)</li>
+                            <li>🚿 2 Full Bathrooms</li>
+                            <li>🍳 Well-Equipped Kitchen</li>
+                            <li>🛋️ Cozy Living & Dining</li>
+                            <li>📐 18 × 20 Meters (360 sqm)</li>
+                            <li>✅ Comfortable living, secure, all utilities</li>
+                        </ul>
+                        <a href="#" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Property 9 -->
+                <div class="property-card" data-price="6200000" data-bedrooms="5" data-location="Senegambia" data-name="The Executive Villa">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600&q=80" alt="Classic Gambian Villa" class="property-img" loading="lazy">
+                    </div>
+                    <div class="property-info">
+                        <h3 class="property-name">The Executive Villa</h3>
+                        <p class="property-price">GMD 6,200,000</p>
+                        <p class="property-location">📍 Senegambia, Serekunda Area</p>
+                        <p class="property-type">Classic Gambian Standard Bungalow</p>
+                        <ul class="property-details">
+                            <li>🛏️ 5 Bedrooms (3 Ensuite)</li>
+                            <li>🚿 4 Full Bathrooms</li>
+                            <li>🍳 Luxury Kitchen</li>
+                            <li>🛋️ Grand Living & Dining</li>
+                            <li>📐 30 × 30 Meters (900 sqm)</li>
+                            <li>✅ Executive standard, premium location, all amenities</li>
+                        </ul>
+                        <a href="#" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Property 10 -->
+                <div class="property-card" data-price="4000000" data-bedrooms="3" data-location="Kanifing" data-name="The Traditional Home">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600&q=80" alt="Classic Gambian Traditional Home" class="property-img" loading="lazy">
+                    </div>
+                    <div class="property-info">
+                        <h3 class="property-name">The Traditional Home</h3>
+                        <p class="property-price">GMD 4,000,000</p>
+                        <p class="property-location">📍 Kanifing, Serekunda Area</p>
+                        <p class="property-type">Classic Gambian Standard Bungalow</p>
+                        <ul class="property-details">
+                            <li>🛏️ 3 Bedrooms (1 Ensuite Master)</li>
+                            <li>🚿 2 Full Bathrooms</li>
+                            <li>🍳 Traditional Kitchen</li>
+                            <li>🛋️ Spacious Living & Dining</li>
+                            <li>📐 20 × 20 Meters (400 sqm)</li>
+                            <li>✅ Authentic design, secure, reliable utilities</li>
+                        </ul>
+                        <a href="#" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Property 11 -->
+                <div class="property-card" data-price="5800000" data-bedrooms="4" data-location="Abuko" data-name="The Riverside Bungalow">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600&q=80" alt="Classic Gambian Bungalow" class="property-img" loading="lazy">
+                    </div>
+                    <div class="property-info">
+                        <h3 class="property-name">The Riverside Bungalow</h3>
+                        <p class="property-price">GMD 5,800,000</p>
+                        <p class="property-location">📍 Abuko, Serekunda Area</p>
+                        <p class="property-type">Classic Gambian Standard Bungalow</p>
+                        <ul class="property-details">
+                            <li>🛏️ 4 Bedrooms (2 Ensuite)</li>
+                            <li>🚿 3 Full Bathrooms</li>
+                            <li>🍳 Modern Kitchen</li>
+                            <li>🛋️ Elegant Living & Dining</li>
+                            <li>📐 25 × 22 Meters (550 sqm)</li>
+                            <li>✅ Riverside location, premium finishes, fully secured</li>
+                        </ul>
+                        <a href="#" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Property 12 -->
+                <div class="property-card" data-price="3500000" data-bedrooms="3" data-location="Tallinding" data-name="The Affordable Dream">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600&q=80" alt="Classic Gambian Affordable Home" class="property-img" loading="lazy">
+                    </div>
+                    <div class="property-info">
+                        <h3 class="property-name">The Affordable Dream</h3>
+                        <p class="property-price">GMD 3,500,000</p>
+                        <p class="property-location">📍 Tallinding, Serekunda Area</p>
+                        <p class="property-type">Classic Gambian Standard Bungalow</p>
+                        <ul class="property-details">
+                            <li>🛏️ 3 Bedrooms (1 Ensuite Master)</li>
+                            <li>🚿 2 Full Bathrooms</li>
+                            <li>🍳 Functional Kitchen</li>
+                            <li>🛋️ Comfortable Living & Dining</li>
+                            <li>📐 18 × 18 Meters (324 sqm)</li>
+                            <li>✅ Great value, secure, all basic utilities</li>
+                        </ul>
+                        <a href="#" class="btn btn-small">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Land Section -->
+    <section id="land" class="land-section">
+        <div class="container">
+            <h2 class="section-title">Fully Demarcated Land Plots</h2>
+            <p style="text-align: center; margin-bottom: var(--spacing-lg); color: var(--color-gray); max-width: 900px; margin-left: auto; margin-right: auto;">Investing in land is investing in your future. We specialize in providing legally verified, ready-to-build plots in areas strategically positioned for growth and development. All plots are demarcated and come with necessary documentation.</p>
+            
+            <!-- Yundum Area -->
+            <div class="area-section">
+                <h3 class="area-title">Yundum</h3>
+                <p class="area-description">Known for its proximity to the airport and new infrastructure.</p>
+                <div class="land-grid">
+                    <div class="land-card">
+                        <div class="land-sketch">
+                            <div class="sketch-placeholder">
+                                <div class="sketch-plan">
+                                    <span class="sketch-dimensions">25×25m</span>
+                                </div>
+                            </div>
+                            <p class="sketch-label">Sketch Plan</p>
+                        </div>
+                        <div class="land-info">
+                            <p class="land-plot-id"><strong>Plot ID:</strong> YD-P105</p>
+                            <p class="land-size"><strong>Size:</strong> 25 × 25 Meters (625 sqm)</p>
+                            <p class="land-price"><strong>Price:</strong> GMD 850,000</p>
+                            <p class="land-status available"><strong>Status:</strong> Available</p>
+                            <a href="#" class="btn btn-small">View Details</a>
+                        </div>
+                    </div>
+                    <div class="land-card">
+                        <div class="land-sketch">
+                            <div class="sketch-placeholder">
+                                <div class="sketch-plan">
+                                    <span class="sketch-dimensions">20×25m</span>
+                                </div>
+                            </div>
+                            <p class="sketch-label">Sketch Plan</p>
+                        </div>
+                        <div class="land-info">
+                            <p class="land-plot-id"><strong>Plot ID:</strong> YD-P106</p>
+                            <p class="land-size"><strong>Size:</strong> 20 × 25 Meters (500 sqm)</p>
+                            <p class="land-price"><strong>Price:</strong> GMD 780,000</p>
+                            <p class="land-status available"><strong>Status:</strong> Available</p>
+                            <a href="#" class="btn btn-small">View Details</a>
+                        </div>
+                    </div>
+                    <div class="land-card">
+                        <div class="land-sketch">
+                            <div class="sketch-placeholder">
+                                <div class="sketch-plan">
+                                    <span class="sketch-dimensions">30×20m</span>
+                                </div>
+                            </div>
+                            <p class="sketch-label">Sketch Plan</p>
+                        </div>
+                        <div class="land-info">
+                            <p class="land-plot-id"><strong>Plot ID:</strong> YD-P107</p>
+                            <p class="land-size"><strong>Size:</strong> 30 × 20 Meters (600 sqm)</p>
+                            <p class="land-price"><strong>Price:</strong> GMD 920,000</p>
+                            <p class="land-status available"><strong>Status:</strong> Available</p>
+                            <a href="#" class="btn btn-small">View Details</a>
+                        </div>
+                    </div>
+                    <div class="land-card">
+                        <div class="land-sketch">
+                            <div class="sketch-placeholder">
+                                <div class="sketch-plan">
+                                    <span class="sketch-dimensions">22×22m</span>
+                                </div>
+                            </div>
+                            <p class="sketch-label">Sketch Plan</p>
+                        </div>
+                        <div class="land-info">
+                            <p class="land-plot-id"><strong>Plot ID:</strong> YD-P108</p>
+                            <p class="land-size"><strong>Size:</strong> 22 × 22 Meters (484 sqm)</p>
+                            <p class="land-price"><strong>Price:</strong> GMD 750,000</p>
+                            <p class="land-status available"><strong>Status:</strong> Available</p>
+                            <a href="#" class="btn btn-small">View Details</a>
+                        </div>
+                    </div>
+                    <div class="land-card">
+                        <div class="land-sketch">
+                            <div class="sketch-placeholder">
+                                <div class="sketch-plan">
+                                    <span class="sketch-dimensions">25×30m</span>
+                                </div>
+                            </div>
+                            <p class="sketch-label">Sketch Plan</p>
+                        </div>
+                        <div class="land-info">
+                            <p class="land-plot-id"><strong>Plot ID:</strong> YD-P109</p>
+                            <p class="land-size"><strong>Size:</strong> 25 × 30 Meters (750 sqm)</p>
+                            <p class="land-price"><strong>Price:</strong> GMD 1,050,000</p>
+                            <p class="land-status available"><strong>Status:</strong> Available</p>
+                            <a href="#" class="btn btn-small">View Details</a>
+                        </div>
+                    </div>
+                    <div class="land-card">
+                        <div class="land-sketch">
+                            <div class="sketch-placeholder">
+                                <div class="sketch-plan">
+                                    <span class="sketch-dimensions">18×25m</span>
+                                </div>
+                            </div>
+                            <p class="sketch-label">Sketch Plan</p>
+                        </div>
+                        <div class="land-info">
+                            <p class="land-plot-id"><strong>Plot ID:</strong> YD-P110</p>
+                            <p class="land-size"><strong>Size:</strong> 18 × 25 Meters (450 sqm)</p>
+                            <p class="land-price"><strong>Price:</strong> GMD 680,000</p>
+                            <p class="land-status available"><strong>Status:</strong> Available</p>
+                            <a href="#" class="btn btn-small">View Details</a>
+                        </div>
+                    </div>
+                    <div class="land-card">
+                        <div class="land-sketch">
+                            <div class="sketch-placeholder">
+                                <div class="sketch-plan">
+                                    <span class="sketch-dimensions">28×25m</span>
+                                </div>
+                            </div>
+                            <p class="sketch-label">Sketch Plan</p>
+                        </div>
+                        <div class="land-info">
+                            <p class="land-plot-id"><strong>Plot ID:</strong> YD-P111</p>
+                            <p class="land-size"><strong>Size:</strong> 28 × 25 Meters (700 sqm)</p>
+                            <p class="land-price"><strong>Price:</strong> GMD 980,000</p>
+                            <p class="land-status available"><strong>Status:</strong> Available</p>
+                            <a href="#" class="btn btn-small">View Details</a>
+                        </div>
+                    </div>
+                    <div class="land-card">
+                        <div class="land-sketch">
+                            <div class="sketch-placeholder">
+                                <div class="sketch-plan">
+                                    <span class="sketch-dimensions">20×20m</span>
+                                </div>
+                            </div>
+                            <p class="sketch-label">Sketch Plan</p>
+                        </div>
+                        <div class="land-info">
+                            <p class="land-plot-id"><strong>Plot ID:</strong> YD-P112</p>
+                            <p class="land-size"><strong>Size:</strong> 20 × 20 Meters (400 sqm)</p>
+                            <p class="land-price"><strong>Price:</strong> GMD 720,000</p>
+                            <p class="land-status available"><strong>Status:</strong> Available</p>
+                            <a href="#" class="btn btn-small">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Brikama Area -->
+            <div class="area-section">
+                <h3 class="area-title">Brikama</h3>
+                <p class="area-description">A rapidly developing hub, offering larger plot sizes and community living.</p>
+                <div class="land-grid">
+                    <div class="land-card">
+                        <div class="land-sketch">
+                            <div class="sketch-placeholder">
+                                <div class="sketch-plan">
+                                    <span class="sketch-dimensions">30×20m</span>
+                                </div>
+                            </div>
+                            <p class="sketch-label">Sketch Plan</p>
+                        </div>
+                        <div class="land-info">
+                            <p class="land-plot-id"><strong>Plot ID:</strong> BK-L22</p>
+                            <p class="land-size"><strong>Size:</strong> 30 × 20 Meters (600 sqm)</p>
+                            <p class="land-price"><strong>Price:</strong> GMD 720,000</p>
+                            <p class="land-status available"><strong>Status:</strong> Available</p>
+                            <a href="#" class="btn btn-small">View Details</a>
+                        </div>
+                    </div>
+                    <div class="land-card">
+                        <div class="land-sketch">
+                            <div class="sketch-placeholder">
+                                <div class="sketch-plan">
+                                    <span class="sketch-dimensions">35×25m</span>
+                                </div>
+                            </div>
+                            <p class="sketch-label">Sketch Plan</p>
+                        </div>
+                        <div class="land-info">
+                            <p class="land-plot-id"><strong>Plot ID:</strong> BK-L23</p>
+                            <p class="land-size"><strong>Size:</strong> 35 × 25 Meters (875 sqm)</p>
+                            <p class="land-price"><strong>Price:</strong> GMD 850,000</p>
+                            <p class="land-status available"><strong>Status:</strong> Available</p>
+                            <a href="#" class="btn btn-small">View Details</a>
+                        </div>
+                    </div>
+                    <div class="land-card">
+                        <div class="land-sketch">
+                            <div class="sketch-placeholder">
+                                <div class="sketch-plan">
+                                    <span class="sketch-dimensions">25×25m</span>
+                                </div>
+                            </div>
+                            <p class="sketch-label">Sketch Plan</p>
+                        </div>
+                        <div class="land-info">
+                            <p class="land-plot-id"><strong>Plot ID:</strong> BK-L24</p>
+                            <p class="land-size"><strong>Size:</strong> 25 × 25 Meters (625 sqm)</p>
+                            <p class="land-price"><strong>Price:</strong> GMD 680,000</p>
+                            <p class="land-status available"><strong>Status:</strong> Available</p>
+                            <a href="#" class="btn btn-small">View Details</a>
+                        </div>
+                    </div>
+                    <div class="land-card">
+                        <div class="land-sketch">
+                            <div class="sketch-placeholder">
+                                <div class="sketch-plan">
+                                    <span class="sketch-dimensions">32×22m</span>
+                                </div>
+                            </div>
+                            <p class="sketch-label">Sketch Plan</p>
+                        </div>
+                        <div class="land-info">
+                            <p class="land-plot-id"><strong>Plot ID:</strong> BK-L25</p>
+                            <p class="land-size"><strong>Size:</strong> 32 × 22 Meters (704 sqm)</p>
+                            <p class="land-price"><strong>Price:</strong> GMD 790,000</p>
+                            <p class="land-status available"><strong>Status:</strong> Available</p>
+                            <a href="#" class="btn btn-small">View Details</a>
+                        </div>
+                    </div>
+                    <div class="land-card">
+                        <div class="land-sketch">
+                            <div class="sketch-placeholder">
+                                <div class="sketch-plan">
+                                    <span class="sketch-dimensions">28×20m</span>
+                                </div>
+                            </div>
+                            <p class="sketch-label">Sketch Plan</p>
+                        </div>
+                        <div class="land-info">
+                            <p class="land-plot-id"><strong>Plot ID:</strong> BK-L26</p>
+                            <p class="land-size"><strong>Size:</strong> 28 × 20 Meters (560 sqm)</p>
+                            <p class="land-price"><strong>Price:</strong> GMD 650,000</p>
+                            <p class="land-status available"><strong>Status:</strong> Available</p>
+                            <a href="#" class="btn btn-small">View Details</a>
+                        </div>
+                    </div>
+                    <div class="land-card">
+                        <div class="land-sketch">
+                            <div class="sketch-placeholder">
+                                <div class="sketch-plan">
+                                    <span class="sketch-dimensions">30×30m</span>
+                                </div>
+                            </div>
+                            <p class="sketch-label">Sketch Plan</p>
+                        </div>
+                        <div class="land-info">
+                            <p class="land-plot-id"><strong>Plot ID:</strong> BK-L27</p>
+                            <p class="land-size"><strong>Size:</strong> 30 × 30 Meters (900 sqm)</p>
+                            <p class="land-price"><strong>Price:</strong> GMD 950,000</p>
+                            <p class="land-status available"><strong>Status:</strong> Available</p>
+                            <a href="#" class="btn btn-small">View Details</a>
+                        </div>
+                    </div>
+                    <div class="land-card">
+                        <div class="land-sketch">
+                            <div class="sketch-placeholder">
+                                <div class="sketch-plan">
+                                    <span class="sketch-dimensions">22×25m</span>
+                                </div>
+                            </div>
+                            <p class="sketch-label">Sketch Plan</p>
+                        </div>
+                        <div class="land-info">
+                            <p class="land-plot-id"><strong>Plot ID:</strong> BK-L28</p>
+                            <p class="land-size"><strong>Size:</strong> 22 × 25 Meters (550 sqm)</p>
+                            <p class="land-price"><strong>Price:</strong> GMD 700,000</p>
+                            <p class="land-status available"><strong>Status:</strong> Available</p>
+                            <a href="#" class="btn btn-small">View Details</a>
+                        </div>
+                    </div>
+                    <div class="land-card">
+                        <div class="land-sketch">
+                            <div class="sketch-placeholder">
+                                <div class="sketch-plan">
+                                    <span class="sketch-dimensions">26×24m</span>
+                                </div>
+                            </div>
+                            <p class="sketch-label">Sketch Plan</p>
+                        </div>
+                        <div class="land-info">
+                            <p class="land-plot-id"><strong>Plot ID:</strong> BK-L29</p>
+                            <p class="land-size"><strong>Size:</strong> 26 × 24 Meters (624 sqm)</p>
+                            <p class="land-price"><strong>Price:</strong> GMD 740,000</p>
+                            <p class="land-status available"><strong>Status:</strong> Available</p>
+                            <a href="#" class="btn btn-small">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sukuta Area -->
+            <div class="area-section">
+                <h3 class="area-title">Sukuta</h3>
+                <p class="area-description">A residential favorite, offering good accessibility to Serekunda and the coast.</p>
+                <div class="land-grid">
+                    <div class="land-card">
+                        <div class="land-sketch">
+                            <div class="sketch-placeholder">
+                                <div class="sketch-plan">
+                                    <span class="sketch-dimensions">18×20m</span>
+                                </div>
+                            </div>
+                            <p class="sketch-label">Sketch Plan</p>
+                        </div>
+                        <div class="land-info">
+                            <p class="land-plot-id"><strong>Plot ID:</strong> SK-T8A</p>
+                            <p class="land-size"><strong>Size:</strong> 18 × 20 Meters (360 sqm)</p>
+                            <p class="land-price"><strong>Price:</strong> GMD 950,000</p>
+                            <p class="land-status available"><strong>Status:</strong> Available</p>
+                            <a href="#" class="btn btn-small">View Details</a>
+                        </div>
+                    </div>
+                    <div class="land-card">
+                        <div class="land-sketch">
+                            <div class="sketch-placeholder">
+                                <div class="sketch-plan">
+                                    <span class="sketch-dimensions">20×22m</span>
+                                </div>
+                            </div>
+                            <p class="sketch-label">Sketch Plan</p>
+                        </div>
+                        <div class="land-info">
+                            <p class="land-plot-id"><strong>Plot ID:</strong> SK-T8B</p>
+                            <p class="land-size"><strong>Size:</strong> 20 × 22 Meters (440 sqm)</p>
+                            <p class="land-price"><strong>Price:</strong> GMD 1,050,000</p>
+                            <p class="land-status available"><strong>Status:</strong> Available</p>
+                            <a href="#" class="btn btn-small">View Details</a>
+                        </div>
+                    </div>
+                    <div class="land-card">
+                        <div class="land-sketch">
+                            <div class="sketch-placeholder">
+                                <div class="sketch-plan">
+                                    <span class="sketch-dimensions">16×20m</span>
+                                </div>
+                            </div>
+                            <p class="sketch-label">Sketch Plan</p>
+                        </div>
+                        <div class="land-info">
+                            <p class="land-plot-id"><strong>Plot ID:</strong> SK-T8C</p>
+                            <p class="land-size"><strong>Size:</strong> 16 × 20 Meters (320 sqm)</p>
+                            <p class="land-price"><strong>Price:</strong> GMD 880,000</p>
+                            <p class="land-status available"><strong>Status:</strong> Available</p>
+                            <a href="#" class="btn btn-small">View Details</a>
+                        </div>
+                    </div>
+                    <div class="land-card">
+                        <div class="land-sketch">
+                            <div class="sketch-placeholder">
+                                <div class="sketch-plan">
+                                    <span class="sketch-dimensions">22×20m</span>
+                                </div>
+                            </div>
+                            <p class="sketch-label">Sketch Plan</p>
+                        </div>
+                        <div class="land-info">
+                            <p class="land-plot-id"><strong>Plot ID:</strong> SK-T8D</p>
+                            <p class="land-size"><strong>Size:</strong> 22 × 20 Meters (440 sqm)</p>
+                            <p class="land-price"><strong>Price:</strong> GMD 1,100,000</p>
+                            <p class="land-status available"><strong>Status:</strong> Available</p>
+                            <a href="#" class="btn btn-small">View Details</a>
+                        </div>
+                    </div>
+                    <div class="land-card">
+                        <div class="land-sketch">
+                            <div class="sketch-placeholder">
+                                <div class="sketch-plan">
+                                    <span class="sketch-dimensions">19×21m</span>
+                                </div>
+                            </div>
+                            <p class="sketch-label">Sketch Plan</p>
+                        </div>
+                        <div class="land-info">
+                            <p class="land-plot-id"><strong>Plot ID:</strong> SK-T8E</p>
+                            <p class="land-size"><strong>Size:</strong> 19 × 21 Meters (399 sqm)</p>
+                            <p class="land-price"><strong>Price:</strong> GMD 980,000</p>
+                            <p class="land-status available"><strong>Status:</strong> Available</p>
+                            <a href="#" class="btn btn-small">View Details</a>
+                        </div>
+                    </div>
+                    <div class="land-card">
+                        <div class="land-sketch">
+                            <div class="sketch-placeholder">
+                                <div class="sketch-plan">
+                                    <span class="sketch-dimensions">18×18m</span>
+                                </div>
+                            </div>
+                            <p class="sketch-label">Sketch Plan</p>
+                        </div>
+                        <div class="land-info">
+                            <p class="land-plot-id"><strong>Plot ID:</strong> SK-T8F</p>
+                            <p class="land-size"><strong>Size:</strong> 18 × 18 Meters (324 sqm)</p>
+                            <p class="land-price"><strong>Price:</strong> GMD 920,000</p>
+                            <p class="land-status available"><strong>Status:</strong> Available</p>
+                            <a href="#" class="btn btn-small">View Details</a>
+                        </div>
+                    </div>
+                    <div class="land-card">
+                        <div class="land-sketch">
+                            <div class="sketch-placeholder">
+                                <div class="sketch-plan">
+                                    <span class="sketch-dimensions">20×25m</span>
+                                </div>
+                            </div>
+                            <p class="sketch-label">Sketch Plan</p>
+                        </div>
+                        <div class="land-info">
+                            <p class="land-plot-id"><strong>Plot ID:</strong> SK-T8G</p>
+                            <p class="land-size"><strong>Size:</strong> 20 × 25 Meters (500 sqm)</p>
+                            <p class="land-price"><strong>Price:</strong> GMD 1,150,000</p>
+                            <p class="land-status available"><strong>Status:</strong> Available</p>
+                            <a href="#" class="btn btn-small">View Details</a>
+                        </div>
+                    </div>
+                    <div class="land-card">
+                        <div class="land-sketch">
+                            <div class="sketch-placeholder">
+                                <div class="sketch-plan">
+                                    <span class="sketch-dimensions">17×22m</span>
+                                </div>
+                            </div>
+                            <p class="sketch-label">Sketch Plan</p>
+                        </div>
+                        <div class="land-info">
+                            <p class="land-plot-id"><strong>Plot ID:</strong> SK-T8H</p>
+                            <p class="land-size"><strong>Size:</strong> 17 × 22 Meters (374 sqm)</p>
+                            <p class="land-price"><strong>Price:</strong> GMD 940,000</p>
+                            <p class="land-status available"><strong>Status:</strong> Available</p>
+                            <a href="#" class="btn btn-small">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Jabang Area -->
+            <div class="area-section">
+                <h3 class="area-title">Jabang</h3>
+                <p class="area-description">Prime location near major roads and recent commercial developments.</p>
+                <div class="land-grid">
+                    <div class="land-card">
+                        <div class="land-sketch">
+                            <div class="sketch-placeholder">
+                                <div class="sketch-plan">
+                                    <span class="sketch-dimensions">22×25m</span>
+                                </div>
+                            </div>
+                            <p class="sketch-label">Sketch Plan</p>
+                        </div>
+                        <div class="land-info">
+                            <p class="land-plot-id"><strong>Plot ID:</strong> JB-R4C</p>
+                            <p class="land-size"><strong>Size:</strong> 22 × 25 Meters (550 sqm)</p>
+                            <p class="land-price"><strong>Price:</strong> GMD 1,100,000</p>
+                            <p class="land-status available"><strong>Status:</strong> Available</p>
+                            <a href="#" class="btn btn-small">View Details</a>
+                        </div>
+                    </div>
+                    <div class="land-card">
+                        <div class="land-sketch">
+                            <div class="sketch-placeholder">
+                                <div class="sketch-plan">
+                                    <span class="sketch-dimensions">24×25m</span>
+                                </div>
+                            </div>
+                            <p class="sketch-label">Sketch Plan</p>
+                        </div>
+                        <div class="land-info">
+                            <p class="land-plot-id"><strong>Plot ID:</strong> JB-R4D</p>
+                            <p class="land-size"><strong>Size:</strong> 24 × 25 Meters (600 sqm)</p>
+                            <p class="land-price"><strong>Price:</strong> GMD 1,200,000</p>
+                            <p class="land-status available"><strong>Status:</strong> Available</p>
+                            <a href="#" class="btn btn-small">View Details</a>
+                        </div>
+                    </div>
+                    <div class="land-card">
+                        <div class="land-sketch">
+                            <div class="sketch-placeholder">
+                                <div class="sketch-plan">
+                                    <span class="sketch-dimensions">20×25m</span>
+                                </div>
+                            </div>
+                            <p class="sketch-label">Sketch Plan</p>
+                        </div>
+                        <div class="land-info">
+                            <p class="land-plot-id"><strong>Plot ID:</strong> JB-R4E</p>
+                            <p class="land-size"><strong>Size:</strong> 20 × 25 Meters (500 sqm)</p>
+                            <p class="land-price"><strong>Price:</strong> GMD 1,050,000</p>
+                            <p class="land-status available"><strong>Status:</strong> Available</p>
+                            <a href="#" class="btn btn-small">View Details</a>
+                        </div>
+                    </div>
+                    <div class="land-card">
+                        <div class="land-sketch">
+                            <div class="sketch-placeholder">
+                                <div class="sketch-plan">
+                                    <span class="sketch-dimensions">25×28m</span>
+                                </div>
+                            </div>
+                            <p class="sketch-label">Sketch Plan</p>
+                        </div>
+                        <div class="land-info">
+                            <p class="land-plot-id"><strong>Plot ID:</strong> JB-R4F</p>
+                            <p class="land-size"><strong>Size:</strong> 25 × 28 Meters (700 sqm)</p>
+                            <p class="land-price"><strong>Price:</strong> GMD 1,350,000</p>
+                            <p class="land-status available"><strong>Status:</strong> Available</p>
+                            <a href="#" class="btn btn-small">View Details</a>
+                        </div>
+                    </div>
+                    <div class="land-card">
+                        <div class="land-sketch">
+                            <div class="sketch-placeholder">
+                                <div class="sketch-plan">
+                                    <span class="sketch-dimensions">23×24m</span>
+                                </div>
+                            </div>
+                            <p class="sketch-label">Sketch Plan</p>
+                        </div>
+                        <div class="land-info">
+                            <p class="land-plot-id"><strong>Plot ID:</strong> JB-R4G</p>
+                            <p class="land-size"><strong>Size:</strong> 23 × 24 Meters (552 sqm)</p>
+                            <p class="land-price"><strong>Price:</strong> GMD 1,120,000</p>
+                            <p class="land-status available"><strong>Status:</strong> Available</p>
+                            <a href="#" class="btn btn-small">View Details</a>
+                        </div>
+                    </div>
+                    <div class="land-card">
+                        <div class="land-sketch">
+                            <div class="sketch-placeholder">
+                                <div class="sketch-plan">
+                                    <span class="sketch-dimensions">21×26m</span>
+                                </div>
+                            </div>
+                            <p class="sketch-label">Sketch Plan</p>
+                        </div>
+                        <div class="land-info">
+                            <p class="land-plot-id"><strong>Plot ID:</strong> JB-R4H</p>
+                            <p class="land-size"><strong>Size:</strong> 21 × 26 Meters (546 sqm)</p>
+                            <p class="land-price"><strong>Price:</strong> GMD 1,080,000</p>
+                            <p class="land-status available"><strong>Status:</strong> Available</p>
+                            <a href="#" class="btn btn-small">View Details</a>
+                        </div>
+                    </div>
+                    <div class="land-card">
+                        <div class="land-sketch">
+                            <div class="sketch-placeholder">
+                                <div class="sketch-plan">
+                                    <span class="sketch-dimensions">22×23m</span>
+                                </div>
+                            </div>
+                            <p class="sketch-label">Sketch Plan</p>
+                        </div>
+                        <div class="land-info">
+                            <p class="land-plot-id"><strong>Plot ID:</strong> JB-R4I</p>
+                            <p class="land-size"><strong>Size:</strong> 22 × 23 Meters (506 sqm)</p>
+                            <p class="land-price"><strong>Price:</strong> GMD 1,030,000</p>
+                            <p class="land-status available"><strong>Status:</strong> Available</p>
+                            <a href="#" class="btn btn-small">View Details</a>
+                        </div>
+                    </div>
+                    <div class="land-card">
+                        <div class="land-sketch">
+                            <div class="sketch-placeholder">
+                                <div class="sketch-plan">
+                                    <span class="sketch-dimensions">26×25m</span>
+                                </div>
+                            </div>
+                            <p class="sketch-label">Sketch Plan</p>
+                        </div>
+                        <div class="land-info">
+                            <p class="land-plot-id"><strong>Plot ID:</strong> JB-R4J</p>
+                            <p class="land-size"><strong>Size:</strong> 26 × 25 Meters (650 sqm)</p>
+                            <p class="land-price"><strong>Price:</strong> GMD 1,280,000</p>
+                            <p class="land-status available"><strong>Status:</strong> Available</p>
+                            <a href="#" class="btn btn-small">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistics Section -->
+    <section class="statistics-section">
+        <div class="container">
+            <h2 class="section-title">Why Choose Gibbi Real Estate?</h2>
+            <div class="statistics-grid">
+                <div class="stat-card">
+                    <div class="stat-number" data-target="500">0</div>
+                    <div class="stat-label">Properties Sold</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="200">0</div>
+                    <div class="stat-label">Happy Clients</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="15">0</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="98">0</div>
+                    <div class="stat-label">% Satisfaction Rate</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <h2 class="section-title">What Our Clients Say</h2>
+            <p style="text-align: center; margin-bottom: var(--spacing-md); color: var(--color-gray);">Don't just take our word for it - hear from our satisfied clients</p>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">"Gibbi Real Estate made our dream of owning a home in Serekunda a reality. Their team was professional, transparent, and guided us through every step of the process."</p>
+                    <div class="testimonial-author">
+                        <strong>Amadou Jallow</strong>
+                        <span>Property Owner, Fajikunda</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">"Excellent service! They helped us find the perfect land plot in Brikama. The documentation process was smooth and hassle-free. Highly recommended!"</p>
+                    <div class="testimonial-author">
+                        <strong>Fatou Sarr</strong>
+                        <span>Land Owner, Brikama</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">★★★★★</div>
+                    <p class="testimonial-text">"As a first-time buyer, I was nervous about the process. The team at Gibbi Real Estate was patient, knowledgeable, and made everything easy to understand."</p>
+                    <div class="testimonial-author">
+                        <strong>Ousmane Njie</strong>
+                        <span>Property Owner, Kololi</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mortgage Calculator Section -->
+    <section class="calculator-section">
+        <div class="container">
+            <h2 class="section-title">Mortgage Calculator</h2>
+            <p style="text-align: center; margin-bottom: var(--spacing-md); color: var(--color-gray);">Calculate your monthly mortgage payment</p>
+            <div class="calculator-wrapper">
+                <div class="calculator-form">
+                    <div class="form-group">
+                        <label for="loan-amount">Property Price (GMD)</label>
+                        <input type="number" id="loan-amount" placeholder="e.g., 4500000" min="0" step="1000">
+                    </div>
+                    <div class="form-group">
+                        <label for="down-payment">Down Payment (GMD)</label>
+                        <input type="number" id="down-payment" placeholder="e.g., 900000" min="0" step="1000">
+                    </div>
+                    <div class="form-group">
+                        <label for="interest-rate">Annual Interest Rate (%)</label>
+                        <input type="number" id="interest-rate" placeholder="e.g., 12" min="0" max="30" step="0.1" value="12">
+                    </div>
+                    <div class="form-group">
+                        <label for="loan-term">Loan Term (Years)</label>
+                        <input type="number" id="loan-term" placeholder="e.g., 20" min="1" max="30" step="1" value="20">
+                    </div>
+                    <button type="button" id="calculate-btn" class="btn btn-primary">Calculate</button>
+                </div>
+                <div class="calculator-results" id="calculator-results">
+                    <h3>Monthly Payment</h3>
+                    <div class="result-amount" id="monthly-payment">GMD 0</div>
+                    <div class="result-details">
+                        <div class="result-item">
+                            <span>Total Loan Amount:</span>
+                            <span id="total-loan">GMD 0</span>
+                        </div>
+                        <div class="result-item">
+                            <span>Total Interest:</span>
+                            <span id="total-interest">GMD 0</span>
+                        </div>
+                        <div class="result-item">
+                            <span>Total Payment:</span>
+                            <span id="total-payment">GMD 0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Gibbi Real Estate. All rights reserved.</p>
+            <p>Based in Serekunda, The Gambia</p>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>
+
